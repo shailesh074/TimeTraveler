@@ -1,0 +1,6 @@
+{
+  "name": "Time Traveller Hostel",
+  "description": "Boutique community hostel and artistic living experience in Auroville.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
