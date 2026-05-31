@@ -3,7 +3,7 @@
  * Award-winning luxury-hospitality feel, smooth animations, fluid mechanics
  */
 
-document.addEventListener('DOMContentLoaded', () => {
+const initApp = () => {
   // --- 1. Custom Mouse tracking Cursor ---
   const cursor = document.getElementById('custom-cursor');
   const cursorDot = document.getElementById('custom-cursor-dot');
@@ -508,4 +508,10 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', inspectReveal);
   // Initial check on load
   inspectReveal();
-});
+};
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initApp);
+} else {
+  initApp();
+}
